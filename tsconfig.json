@@ -1,0 +1,57 @@
+{
+  "extends": "@ember/app-tsconfig",
+  "compilerOptions": {
+    "paths": {
+      "ember-website/tests/*": ["./tests/*"],
+      "ember-website/*": ["./app/*"],
+      "*": ["./types/*"]
+    },
+    "plugins": [
+      {
+        "name": "@glint/tsserver-plugin"
+      }
+    ],
+    "rootDir": ".",
+    "target": "esnext",
+    "types": [
+      "@ember-data-types/adapter/unstable-preview-types",
+      "@ember-data-types/model/unstable-preview-types",
+      "@ember-data-types/serializer/unstable-preview-types",
+      "@ember-data-types/store/unstable-preview-types",
+      "@glint/ember-tsc/types",
+      "@types/qunit",
+      "@warp-drive-types/core-types/unstable-preview-types",
+      "ember-data-types/unstable-preview-types",
+      "ember-source/types"
+    ]
+  },
+  "include": ["app/**/*", "tests/**/*", "types/**/*"],
+  "glint": {
+    "additionalSpecialForms": {
+      "imports": {
+        "ember-truth-helpers": {
+          "and": "&&",
+          "eq": "===",
+          "not": "!",
+          "not-eq": "!==",
+          "or": "||"
+        },
+        "ember-truth-helpers/helpers/and": {
+          "default": "&&"
+        },
+        "ember-truth-helpers/helpers/eq": {
+          "default": "==="
+        },
+        "ember-truth-helpers/helpers/not": {
+          "default": "!"
+        },
+        "ember-truth-helpers/helpers/not-eq": {
+          "default": "!=="
+        },
+        "ember-truth-helpers/helpers/or": {
+          "default": "||"
+        }
+      }
+    }
+  }
+}

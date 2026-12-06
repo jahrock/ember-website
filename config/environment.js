@@ -1,20 +1,17 @@
 'use strict';
 
 module.exports = function (environment) {
-  let ENV = {
+  const ENV = {
     modulePrefix: 'ember-website',
     environment,
     rootURL: '/',
     locationType: 'trailing-history',
     historySupportMiddleware: true,
     EmberENV: {
+      EXTEND_PROTOTYPES: false,
       FEATURES: {
         // Here you can enable experimental features on an ember canary build
         // e.g. EMBER_NATIVE_DECORATOR_SUPPORT: true
-      },
-      EXTEND_PROTOTYPES: {
-        // Prevent Ember Data from overriding Date.parse.
-        Date: false,
       },
     },
 
@@ -28,24 +25,9 @@ module.exports = function (environment) {
       algoliaKey: '760969ef081fcadc7e0e60faefdb0907',
     },
 
-    'ember-cli-mirage': {
-      enabled: false,
-    },
-
     fastboot: {
       hostWhitelist: [/^localhost:\d+$/],
     },
-
-    metricsAdapters: [
-      {
-        name: 'GoogleAnalytics',
-        environments: ['production'],
-        config: {
-          id: 'UA-27675533-1',
-          require: ['linkid'],
-        },
-      },
-    ],
 
     pageTitle: {
       separator: ' - ',
@@ -71,10 +53,6 @@ module.exports = function (environment) {
 
     ENV.APP.rootElement = '#ember-testing';
     ENV.APP.autoboot = false;
-
-    ENV['ember-cli-mirage'] = {
-      enabled: true,
-    };
   }
 
   if (environment === 'production') {

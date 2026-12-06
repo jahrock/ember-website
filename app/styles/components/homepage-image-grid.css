@@ -1,3 +1,4 @@
+/* stylelint-disable declaration-block-no-redundant-longhand-properties, no-descending-specificity, prettier/prettier, selector-attribute-quotes, selector-class-pattern */
 .homepage-image-grid {
   overflow-x: auto;
 }
@@ -6,7 +7,7 @@
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   grid-template-rows: repeat(4, 100px);
-  grid-gap: 15px;
+  gap: 15px;
   grid-auto-flow: column;
   height: 445px;
   padding: 0;
@@ -45,7 +46,7 @@
   width: max-content;
 }
 
-[class*=well-] img {
+[class*="well-"] img {
   width: auto;
 }
 

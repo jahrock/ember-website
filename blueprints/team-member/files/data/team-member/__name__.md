@@ -2,7 +2,10 @@
 name: <%= dasherizedModuleName %>
 first:
 last:
+bluesky:
 github:
+mastodon:
+social:
 twitter:
 image:
 added: <%= date %>

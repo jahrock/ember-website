@@ -1,5 +1,7 @@
+/* stylelint-disable import-notation */
 @import "components/addon-tabs.css";
 @import "components/brand-logos.css";
+@import "components/community-trends.css";
 @import "components/ecosystem-icons.css";
 @import "components/cta-emberconf.css";
 @import "components/faqs.css";
@@ -12,6 +14,7 @@
 @import "components/team-list.css";
 @import "components/terminal-code.css";
 @import "components/callout-banner.css";
+@import "components/mascots.css";
 @import "legacy/form.css";
 
 @media only percy {
@@ -54,4 +57,10 @@ h1 + *,
 
 button:not([disabled]) {
   cursor: pointer;
+}
+
+.cta-group {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
 }

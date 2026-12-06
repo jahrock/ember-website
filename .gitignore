@@ -1,33 +1,24 @@
-# See https://help.github.com/ignore-files/ for more about ignoring files.
-
 # compiled output
 /dist/
+/declarations/
 /tmp/
 
 # dependencies
-/bower_components/
 /node_modules/
 
 # misc
 /.env*
 /.pnp*
-/.sass-cache
 /.eslintcache
-/connect.lock
 /coverage/
-/libpeerconnection.log
-/npm-debug.log*
+/.pnpm-debug.log
+/.stylelintcache
 /testem.log
-/yarn-error.log
 .DS_Store
 .vscode
 jsconfig.json
-
-# ember-try
-/.node_modules.ember-try/
-/bower.json.ember-try
-/package.json.ember-try
-
 /.lighthouseci/
-
 /.idea/
+
+# broccoli-debug
+/DEBUG/
